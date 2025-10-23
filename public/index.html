@@ -1,0 +1,46 @@
+
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>السلم والثعبان — نسخة مودرن متعددة اللاعبين</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body dir="rtl">
+  <div class="wrap">
+    <header class="top">
+      <h1>السلم والثعبان — Multiplayer</h1>
+      <div class="controls">
+        <input id="nameInput" placeholder="اكتب اسمك" />
+        <button id="joinBtn">انضم</button>
+        <button id="startBtn">ابدأ</button>
+        <button id="resetBtn">إعادة ضبط</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="left">
+        <canvas id="board" width="700" height="700"></canvas>
+      </section>
+      <aside class="right">
+        <div class="panel">
+          <div>الحالة: <span id="status">…</span></div>
+          <div>الدور الآن: <span id="turnInfo">-</span></div>
+          <div id="playersList" class="players"></div>
+          <div class="diceRow">
+            <div id="diceDisplay">-</div>
+            <button id="rollBtn">ارمِ النرد</button>
+          </div>
+          <div class="log" id="log"></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/game.js"></script>
+</body>
+</html>
